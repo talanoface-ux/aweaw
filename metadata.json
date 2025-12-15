@@ -1,0 +1,5 @@
+{
+  "name": "متن به صوت جمینای",
+  "description": "A professional Text-to-Speech application replicating the Google AI Studio experience using Gemini models.",
+  "requestFramePermissions": []
+}
